@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ============================================
+     WEBSITE SEO AND BRANDING
+============================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+      content="AR Micro Systems delivers software development, digital solutions, technology services and IT infrastructure solutions.">
+  <meta name="keywords"
+      content="AR Micro Systems, Software Development, Digital Solutions, IT Services, Technology, Cloud, DevOps">
+  <title>AR Micro Systems | Technology. Innovation. Growth.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ============================================
+     WEBSITE HEADER
+============================================ -->
+  <header class="site-header">
+    <!-- Parent Company Branding -->
+    <a class="brand" href="#home" aria-label="AR Micro Systems home">
+        <img src="logo.png" alt="AR Software Solutions Logo" class="brand-logo">
+    </a>
+    
+    <!-- Mobile Navigation Button -->
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <!-- Main Navigation -->
+    <nav class="navigation">
+      <a href="home.html">Home</a><a href="about.html">About</a><a href="divisions.html">Divisions</a><a href="services.html">Services</a>
+      <a href="work.html">Our Work</a><a href="contact.html" class="nav-cta">Let's Talk <span>↗</span></a>
+    </nav>
+    
+  </header>
+
+  <main>
+<!-- ============================================
+     Contact Section
+============================================ -->
+    <section class="contact section" id="contact">
+      <div class="contact-panel">
+        <div class="contact-copy"><p class="eyebrow"><span></span> 04 — LET'S CONNECT</p><h2>Have an idea?<br><em>Let's build it.</em></h2><p>Tell us what you're working on. We'll be happy to discuss how technology can help.</p><div class="contact-decoration">AR<span>✦</span></div></div>
+        <form class="contact-form" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+          <!-- Netlify form identification -->
+          <input type="hidden" name="form-name" value="contact">
+          <!-- Spam protection -->
+          <div hidden>
+              <label>
+                  Don't fill this out:
+                  <input name="bot-field">
+              </label>
+          </div>
+          <label>Your name<input type="text" name="name" placeholder="Enter your name" required></label>
+          <label>Email address<input type="email" name="email" placeholder="you@gmail.com" required></label>
+          <label>What can we help with?<select name="service"><option>Software Development</option><option>Web Development</option><option>Cloud & DevOps</option><option>IT Infrastructure</option><option>Other enquiry</option></select></label>
+          <label>Tell us a little about your project<textarea name="message" rows="3" placeholder="Share a few details..." required></textarea></label>
+          <button class="button button-gold" type="submit">Prepare enquiry <span>↗</span></button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+<!-- ============================================
+     WEBSITE FOOTER
+============================================ -->
+  <footer class="footer">
+    <!-- Parent Company Logo -->
+    <a class="brand footer-brand" href="#home" aria-label="AR Software Solutions home">
+        <img src="logo.png" alt="AR Micro Systems Logo" class="brand-logo">
+    </a>
+    <p>Innovating Technology. Empowering Businesses.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span>  AR Micro Systems. All rights reserved.</span><span>BUILT WITH PURPOSE.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

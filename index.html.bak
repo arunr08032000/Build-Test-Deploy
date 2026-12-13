@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ============================================
+     WEBSITE SEO AND BRANDING
+============================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+      content="AR Micro Systems delivers software development, digital solutions, technology services and IT infrastructure solutions.">
+  <meta name="keywords"
+      content="AR Micro Systems, Software Development, Digital Solutions, IT Services, Technology, Cloud, DevOps">
+  <title>AR Micro Systems | Technology. Innovation. Growth.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ============================================
+     WEBSITE HEADER
+============================================ -->
+  <header class="site-header">
+    <!-- Parent Company Branding -->
+    <a class="brand" href="#home" aria-label="AR Micro Systems home">
+        <img src="logo.png" alt="AR Software Solutions Logo" class="brand-logo">
+    </a>
+    
+    <!-- Mobile Navigation Button -->
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <!-- Main Navigation -->
+    <!--
+    <nav class="navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
+      <a href="#work">Our Work</a><a href="#contact" class="nav-cta">Let's Talk <span>↗</span></a>
+    </nav>
+    -->
+    <nav class="navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#divisions">Divisions</a><a href="#services">Services</a>
+      <a href="#work">Our Work</a><a href="#contact" class="nav-cta">Let's Talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+<!-- ============================================
+    Home Section
+============================================ -->
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span>WELCOME TO AR MICRO SYSTEMS</p>
+        <h1>Ideas into <em>innovation.</em><br>Technology into impact.</h1>
+        <p class="hero-copy">AR Micro Systems brings together software development,
+        digital solutions, modern technologies and IT services
+        to help businesses innovate, operate and grow.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#divisions">Explore Our Divisions <span>↗</span></a>
+          <a class="text-link" href="#about">Discover Our Company <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>SOFTWARE&nbsp; • &nbsp;DIGITAL&nbsp; • &nbsp;TECHNOLOGY &nbsp; • &nbsp;IT SERVICES</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract AR monogram artwork">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-card">
+          <div class="art-top"><span>AR SYSTEMS</span><span>01 — 04</span></div>
+          <div class="monogram">A<span>R</span></div>
+          <div class="art-bottom"><span>BUILT FOR WHAT'S NEXT</span><b>✦</b></div>
+        </div>
+        <div class="floating-tag tag-top">DESIGN <b>✦</b> BUILD</div>
+        <div class="floating-tag tag-bottom"><b>+</b> Reliable by design</div>
+      </div>
+      <div class="hero-footer"><span>01 / WELCOME</span><span>SCROLL TO DISCOVER ↓</span><span>EST. FOR THE FUTURE</span></div>
+    </section>
+
+<!-- ============================================
+     About Section
+============================================ -->
+    <section class="intro section" id="about">
+      <div class="section-label">01 — WHO WE ARE</div>
+      <div class="intro-grid">
+        <h2>Technology should move your business <em>forward.</em></h2>
+        <div class="intro-text">
+          <p>
+              AR Micro Systems is a technology-focused business
+              bringing together specialised divisions across
+              software development, digital solutions, emerging
+              technologies and IT infrastructure.
+
+              We focus on building practical, reliable and
+              innovative solutions that help businesses
+              simplify operations and achieve their goals.
+          </p>
+          <a class="under-link" href="#divisions">Explore Our Divisions <span>↗</span></a>
+        </div>
+      </div>
+      <div class="values-strip">
+        <div><b>01</b><span>Thoughtful<br>solutions</span></div>
+        <div><b>02</b><span>Reliable<br>technology</span></div>
+        <div><b>03</b><span>Built around<br>your goals</span></div>
+      </div>
+    </section>
+
+<!-- ============================================
+     OUR BUSINESS DIVISIONS
+============================================ -->
+    <section class="divisions section" id="divisions">
+
+        <div class="section-label">
+            02 — OUR BUSINESS DIVISIONS
+        </div>
+
+
+        <!-- Section Introduction -->
+        <div class="section-heading">
+
+            <div>
+
+                <p class="eyebrow dark-eyebrow">
+                    THE AR MICRO SYSTEMS GROUP
+                </p>
+
+                <h2>
+                    Four divisions.
+                    <br>
+                    <em>One technology vision.</em>
+                </h2>
+
+            </div>
+
+            <p>
+                Our business divisions bring together
+                specialised expertise to deliver technology
+                solutions across different business needs.
+            </p>
+
+        </div>
+
+
+        <!-- Division Cards -->
+        <div class="division-grid">
+
+
+            <!-- AR Software Solutions -->
+            <article class="division-card">
+
+                <span class="division-number">01</span>
+
+                <div class="division-icon">⌘</div>
+
+                <h3>AR Software Solutions</h3>
+
+                <p>
+                    Custom software development, web applications,
+                    business management systems and digital products.
+                </p>
+
+                <a href="software.html">
+                    Explore Solutions <span>↗</span>
+                </a>
+
+            </article>
+
+
+            <!-- AR Digital Solutions -->
+            <article class="division-card">
+
+                <span class="division-number">02</span>
+
+                <div class="division-icon">◇</div>
+
+                <h3>AR Digital Solutions</h3>
+
+                <p>
+                    Website development, digital transformation,
+                    online presence and digital business solutions.
+                </p>
+
+                <a href="digital.html">
+                    Explore Solutions <span>↗</span>
+                </a>
+
+            </article>
+
+
+            <!-- AR Technologies -->
+            <article class="division-card">
+
+                <span class="division-number">03</span>
+
+                <div class="division-icon">✳</div>
+
+                <h3>AR Technologies</h3>
+
+                <p>
+                    Cloud platforms, automation, emerging technologies
+                    and modern technology solutions.
+                </p>
+
+                <a href="technologies.html">
+                    Explore Technologies <span>↗</span>
+                </a>
+
+            </article>
+
+
+            <!-- AR IT Services -->
+            <article class="division-card division-card-dark">
+
+                <span class="division-number">04</span>
+
+                <div class="division-icon">⌁</div>
+
+                <h3>AR IT Services</h3>
+
+                <p>
+                    Linux administration, networking, IT infrastructure,
+                    system monitoring and technical support.
+                </p>
+
+                <a href="it-services.html">
+                    Explore Services <span>↗</span>
+                </a>
+
+            </article>
+
+
+        </div>
+
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-label">02 — WHAT WE DO</div>
+      <div class="section-heading">
+        <div><p class="eyebrow dark-eyebrow">OUR CAPABILITIES</p><h2>Technology services.<br><em>Business possibilities.</em></h2></div>
+        <p>From the first idea to dependable day-to-day operations, we help you create and maintain the digital foundations your business needs.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-number">01</span><div class="service-icon">⌘</div><h3>Software Development</h3><p>Custom applications and business tools designed around real workflows and practical needs.</p><a href="#contact">Discuss a project <span>↗</span></a></article>
+        <article class="service-card"><span class="service-number">02</span><div class="service-icon">⌘</div><h3>Web Development</h3><p>Modern, responsive websites and web applications that present your business with clarity.</p><a href="#contact">Discuss a project <span>↗</span></a></article>
+        <article class="service-card"><span class="service-number">03</span><div class="service-icon">◈</div><h3>Cloud & DevOps</h3><p>Deployment workflows, containerisation, automation and cloud infrastructure support.</p><a href="#contact">Discuss a project <span>↗</span></a></article>
+        <article class="service-card"><span class="service-number">04</span><div class="service-icon">⌁</div><h3>IT Infrastructure</h3><p>Linux administration, system support, monitoring, maintenance and infrastructure solutions.</p><a href="#contact">Discuss a project <span>↗</span></a></article>
+        <article class="service-card service-card-dark"><span class="service-number">06</span><div class="service-icon">✳</div><h3>Technology Consulting</h3><p>Clear guidance to help identify the right tools, approach and next steps for your goals.</p><a href="#contact">Let's work together <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="statement-inner"><span class="statement-mark">“</span><p>Good technology doesn't just solve today's problems. It creates room for <em>tomorrow's opportunities.</em></p><span class="statement-caption">THE AR APPROACH</span></div>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="section-label">03 — SELECTED SOLUTIONS</div>
+      <div class="section-heading">
+        <div><p class="eyebrow dark-eyebrow">IDEAS IN ACTION</p><h2>Made to solve.<br><em>Designed to deliver.</em></h2></div>
+        <p>A glimpse of the types of digital and infrastructure solutions we can help plan, build and support.</p>
+      </div>
+      <div class="work-grid">
+        <article class="work-card work-burgundy"><div class="work-visual"><div class="mini-window"><span></span><span></span><span></span><div class="chart-line"></div><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i></div></div></div><div class="work-info"><div><small>BUSINESS APPLICATIONS</small><h3>Workflow & Management Systems</h3></div><span>↗</span></div></article>
+        <article class="work-card work-charcoal"><div class="work-visual"><div class="server-stack"><i></i><i></i><i></i><i></i></div><div class="pulse-ring"></div></div><div class="work-info"><div><small>INFRASTRUCTURE & AUTOMATION</small><h3>Monitoring & DevOps Solutions</h3></div><span>↗</span></div></article>
+      </div>
+      <p class="work-disclaimer">Project examples are representative service areas. Detailed case studies can be added as projects are approved for publication.</p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-panel">
+        <div class="contact-copy"><p class="eyebrow"><span></span> 04 — LET'S CONNECT</p><h2>Have an idea?<br><em>Let's build it.</em></h2><p>Tell us what you're working on. We'll be happy to discuss how technology can help.</p><div class="contact-decoration">AR<span>✦</span></div></div>
+        <form class="contact-form" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+          <!-- Netlify form identification -->
+          <input type="hidden" name="form-name" value="contact">
+          <!-- Spam protection -->
+          <div hidden>
+              <label>
+                  Don't fill this out:
+                  <input name="bot-field">
+              </label>
+          </div>
+          <label>Your name<input type="text" name="name" placeholder="Enter your name" required></label>
+          <label>Email address<input type="email" name="email" placeholder="you@gmail.com" required></label>
+          <label>What can we help with?<select name="service"><option>Software Development</option><option>Web Development</option><option>Cloud & DevOps</option><option>IT Infrastructure</option><option>Other enquiry</option></select></label>
+          <label>Tell us a little about your project<textarea name="message" rows="3" placeholder="Share a few details..." required></textarea></label>
+          <button class="button button-gold" type="submit">Prepare enquiry <span>↗</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+<!-- ============================================
+     WEBSITE FOOTER
+============================================ -->
+  <footer class="footer">
+    <!-- Parent Company Logo -->
+    <a class="brand footer-brand" href="#home" aria-label="AR Software Solutions home">
+        <img src="logo.png" alt="AR Micro Systems Logo" class="brand-logo">
+    </a>
+    <p>Innovating Technology. Empowering Businesses.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span>  AR Micro Systems. All rights reserved.</span><span>BUILT WITH PURPOSE.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
